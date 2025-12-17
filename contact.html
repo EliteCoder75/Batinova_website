@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactez Batinova pour votre projet de rénovation. Devis gratuit sous 24h. Formulaire de contact et coordonnées.">
+    <title>Contact & Devis Gratuit - Batinova</title>
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script>
+        (function(){
+            emailjs.init("YOUR_PUBLIC_KEY"); // À remplacer par votre clé publique EmailJS
+        })();
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="assets/logo.png" alt="BATINOVA">
+                    </a>
+                </div>
+
+                <nav class="nav" id="nav-menu">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Accueil</a></li>
+                        <li><a href="services.html" class="nav-link">Services</a></li>
+                        <li><a href="realisations.html" class="nav-link">Réalisations</a></li>
+                        <li><a href="about.html" class="nav-link">À Propos</a></li>
+                        <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="header-actions">
+                    <a href="tel:0652260668" class="btn-phone">
+                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/>
+                        </svg>
+                        06 52 26 06 68
+                    </a>
+                    <a href="contact.html" class="btn btn-primary">Devis Gratuit</a>
+                </div>
+
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Demander un Devis Gratuit</h1>
+            <p class="page-subtitle">Remplissez le formulaire et recevez votre devis sous 24h</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h2>Contactez-nous</h2>
+                    <p class="contact-intro">
+                        Notre équipe est à votre écoute pour étudier votre projet et vous proposer
+                        la meilleure solution adaptée à vos besoins et votre budget.
+                    </p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Téléphone</h4>
+                                <p><a href="tel:0652260668">06 52 26 06 68</a></p>
+                                <span class="contact-note">Appel direct - Réponse immédiate</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p><a href="mailto:contact@batinovaservice.fr">contact@batinovaservice.fr</a></p>
+                                <span class="contact-note">Réponse sous 24h garantie</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Horaires</h4>
+                                <p>Lundi - Vendredi : 8h - 18h</p>
+                                <span class="contact-note">Dépannage urgent 7j/7</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Zone d'intervention</h4>
+                                <p>Île-de-France et régions limitrophes</p>
+                                <span class="contact-note">Précisez votre localisation dans le formulaire</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-benefits">
+                        <h3>Pourquoi nous choisir ?</h3>
+                        <ul>
+                            <li>✓ Devis gratuit et sans engagement</li>
+                            <li>✓ Réponse sous 24h maximum</li>
+                            <li>✓ Tarifs transparents et compétitifs</li>
+                            <li>✓ Garantie décennale</li>
+                            <li>✓ Satisfaction client 98%</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <form id="devis-form" class="contact-form" novalidate>
+                        <h3 class="form-title">Formulaire de Devis</h3>
+
+                        <!-- Honeypot pour anti-spam -->
+                        <input type="text" name="honeypot" style="display:none" tabindex="-1" autocomplete="off">
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="nom">Nom complet <span class="required">*</span></label>
+                                <input
+                                    type="text"
+                                    id="nom"
+                                    name="nom"
+                                    required
+                                    placeholder="Votre nom et prénom"
+                                    minlength="2"
+                                >
+                                <span class="error-message" id="error-nom"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="telephone">Téléphone <span class="required">*</span></label>
+                                <input
+                                    type="tel"
+                                    id="telephone"
+                                    name="telephone"
+                                    required
+                                    placeholder="06 12 34 56 78"
+                                    pattern="^(0[1-9])([0-9]{8})$"
+                                >
+                                <span class="error-message" id="error-telephone"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email <span class="required">*</span></label>
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    required
+                                    placeholder="votre@email.fr"
+                                >
+                                <span class="error-message" id="error-email"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="codePostal">Code postal <span class="required">*</span></label>
+                                <input
+                                    type="text"
+                                    id="codePostal"
+                                    name="codePostal"
+                                    required
+                                    placeholder="75001"
+                                    pattern="^[0-9]{5}$"
+                                >
+                                <span class="error-message" id="error-codePostal"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="ville">Ville <span class="required">*</span></label>
+                                <input
+                                    type="text"
+                                    id="ville"
+                                    name="ville"
+                                    required
+                                    placeholder="Votre ville"
+                                >
+                                <span class="error-message" id="error-ville"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="typeProjet">Type de projet <span class="required">*</span></label>
+                            <select id="typeProjet" name="typeProjet" required>
+                                <option value="">-- Sélectionnez un type de projet --</option>
+                                <option value="peinture-interieure">Peinture intérieure</option>
+                                <option value="peinture-exterieure">Peinture extérieure</option>
+                                <option value="electricite">Électricité</option>
+                                <option value="plomberie">Plomberie</option>
+                                <option value="sols-carrelage">Sols - Carrelage</option>
+                                <option value="sols-parquet">Sols - Parquet</option>
+                                <option value="renovation-complete">Rénovation complète</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                            <span class="error-message" id="error-typeProjet"></span>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="surface">Surface approximative (m²)</label>
+                                <input
+                                    type="number"
+                                    id="surface"
+                                    name="surface"
+                                    placeholder="Ex: 75"
+                                    min="1"
+                                    max="10000"
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="budget">Budget estimé</label>
+                                <select id="budget" name="budget">
+                                    <option value="">-- Sélectionnez un budget --</option>
+                                    <option value="moins-5000">Moins de 5 000€</option>
+                                    <option value="5000-15000">5 000€ - 15 000€</option>
+                                    <option value="15000-30000">15 000€ - 30 000€</option>
+                                    <option value="plus-30000">Plus de 30 000€</option>
+                                    <option value="non-defini">Je ne sais pas encore</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="description">Description détaillée du projet <span class="required">*</span></label>
+                            <textarea
+                                id="description"
+                                name="description"
+                                required
+                                rows="5"
+                                placeholder="Décrivez votre projet en détail : travaux souhaités, état actuel, attentes particulières..."
+                                maxlength="500"
+                            ></textarea>
+                            <span class="char-count"><span id="char-count">0</span>/500 caractères</span>
+                            <span class="error-message" id="error-description"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="delais">Délais souhaités</label>
+                            <select id="delais" name="delais">
+                                <option value="">-- Sélectionnez un délai --</option>
+                                <option value="urgent">Urgent (moins d'1 mois)</option>
+                                <option value="moyen-terme">Moyen terme (1-3 mois)</option>
+                                <option value="long-terme">Long terme (plus de 3 mois)</option>
+                                <option value="flexible">Flexible</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="photos">Photos du chantier (optionnel)</label>
+                            <input
+                                type="file"
+                                id="photos"
+                                name="photos"
+                                accept="image/*"
+                                multiple
+                                class="file-input"
+                            >
+                            <label for="photos" class="file-label">
+                                <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M19 7v2.99s-1.99.01-2 0V7h-3s.01-1.99 0-2h3V2h2v3h3v2h-3zm-3 4V8h-3V5H5c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2v-8h-3zM5 19l3-4 2 3 3-4 4 5H5z"/>
+                                </svg>
+                                Ajouter des photos (max 3)
+                            </label>
+                            <div id="file-list" class="file-list"></div>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="rgpd" name="rgpd" required>
+                                <span class="checkbox-text">
+                                    J'accepte que mes données soient utilisées pour traiter ma demande de devis.
+                                    <a href="politique-confidentialite.html" target="_blank">Politique de confidentialité</a>
+                                    <span class="required">*</span>
+                                </span>
+                            </label>
+                            <span class="error-message" id="error-rgpd"></span>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary btn-lg btn-block" id="submit-btn">
+                                <span class="btn-text">Envoyer ma Demande de Devis</span>
+                                <span class="btn-loading" style="display: none;">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <circle cx="12" cy="12" r="10" stroke-width="4" opacity="0.25"/>
+                                        <path d="M12 2a10 10 0 0 1 10 10" stroke-width="4" stroke-linecap="round"/>
+                                    </svg>
+                                    Envoi en cours...
+                                </span>
+                            </button>
+                        </div>
+
+                        <p class="form-note">
+                            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/>
+                            </svg>
+                            Les champs marqués d'un <span class="required">*</span> sont obligatoires.
+                            Vos données sont sécurisées et ne seront jamais partagées.
+                        </p>
+                    </form>
+
+                    <!-- Success Message -->
+                    <div id="success-message" class="success-message" style="display: none;">
+                        <div class="success-icon">
+                            <svg width="64" height="64" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+                        <h3>Votre demande a bien été reçue !</h3>
+                        <p>
+                            L'équipe Batinova vous contactera sous <strong>24-48h</strong> pour étudier votre projet
+                            et vous proposer un devis personnalisé.
+                        </p>
+                        <p class="success-contact">
+                            <strong>Besoin urgent ?</strong><br>
+                            Contactez-nous directement au <a href="tel:0652260668">06 52 26 06 68</a>
+                        </p>
+                        <button class="btn btn-secondary" onclick="location.reload()">Envoyer une autre demande</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3 class="footer-title">Batinova</h3>
+                    <p class="footer-text">
+                        Votre spécialiste rénovation en Île-de-France.
+                        Qualité, réactivité et satisfaction client garanties.
+                    </p>
+                    <div class="footer-contact">
+                        <p>
+                            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/>
+                            </svg>
+                            <a href="tel:0652260668">06 52 26 06 68</a>
+                        </p>
+                        <p>
+                            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                            </svg>
+                            <a href="mailto:contact@batinovaservice.fr">contact@batinovaservice.fr</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html#peinture">Peinture</a></li>
+                        <li><a href="services.html#electricite">Électricité</a></li>
+                        <li><a href="services.html#plomberie">Plomberie</a></li>
+                        <li><a href="services.html#sols">Sols</a></li>
+                        <li><a href="services.html#renovation-complete">Rénovation Complète</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Entreprise</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">À Propos</a></li>
+                        <li><a href="realisations.html">Réalisations</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Informations</h4>
+                    <ul class="footer-links">
+                        <li><a href="mentions-legales.html">Mentions Légales</a></li>
+                        <li><a href="cgv.html">CGV</a></li>
+                        <li><a href="politique-confidentialite.html">Politique de Confidentialité</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Batinova. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="contact.html" class="sticky-cta" id="sticky-cta" style="display: none;">
+        Devis Gratuit
+    </a>
+
+    <script src="js/main.js"></script>
+    <script src="js/form.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Page d'accueil -->
+  <url>
+    <loc>https://votredomaine.fr/</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Services -->
+  <url>
+    <loc>https://votredomaine.fr/services.html</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Réalisations -->
+  <url>
+    <loc>https://votredomaine.fr/realisations.html</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- À Propos -->
+  <url>
+    <loc>https://votredomaine.fr/about.html</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Contact -->
+  <url>
+    <loc>https://votredomaine.fr/contact.html</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Mentions légales -->
+  <url>
+    <loc>https://votredomaine.fr/mentions-legales.html</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <!-- CGV -->
+  <url>
+    <loc>https://votredomaine.fr/cgv.html</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <!-- Politique de confidentialité -->
+  <url>
+    <loc>https://votredomaine.fr/politique-confidentialite.html</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+</urlset>
+
+<!--
+INSTRUCTIONS :
+1. Remplacez "votredomaine.fr" par votre vrai domaine
+2. Mettez à jour les dates "lastmod" avec la date actuelle au format YYYY-MM-DD
+3. Soumettez ce sitemap à Google Search Console après déploiement
+4. URL du sitemap : https://votredomaine.fr/sitemap.xml
+
+GÉNÉRATEUR AUTOMATIQUE (alternative) :
+Si vous préférez générer automatiquement le sitemap :
+https://www.xml-sitemaps.com/
+-->

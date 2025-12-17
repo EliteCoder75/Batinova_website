@@ -1,0 +1,51 @@
+# Netlify Configuration
+# https://docs.netlify.com/configure-builds/file-based-configuration/
+
+[build]
+  # Dossier à publier (racine du site)
+  publish = "."
+
+  # Pas de commande de build (site statique)
+  command = ""
+
+# Headers de sécurité
+[[headers]]
+  for = "/*"
+  [headers.values]
+    # Sécurité
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    X-XSS-Protection = "1; mode=block"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+    # Cache des assets statiques
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Cache spécifique pour HTML (pas de cache)
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+# Cache pour CSS et JS
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Redirections (optionnel)
+[[redirects]]
+  from = "/devis"
+  to = "/contact.html"
+  status = 301
+
+# Page 404 personnalisée (optionnel - à créer)
+# [[redirects]]
+#   from = "/*"
+#   to = "/404.html"
+#   status = 404
